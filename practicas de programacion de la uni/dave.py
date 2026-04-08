@@ -1,0 +1,5 @@
+gasolina=float(input("Ingrese la cantidad de litros que desea"))
+tasa=float(input("Ingrese la tasa del dolar a BCV!!!!!!!!!!!!!!!"))
+costo=float(input("ingrese el costo de la gasolina en dolares a pagar"))
+total=(tasa*costo)
+print(f"el costo a pagar en bolivares es de {total} gracias por su compra.")
